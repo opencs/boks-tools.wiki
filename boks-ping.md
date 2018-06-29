@@ -1,5 +1,3 @@
-# boks-ping
-
 ## Notes on the network behavior
 
 TODO: To be credited to the original author.
