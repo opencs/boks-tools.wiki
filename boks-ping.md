@@ -1,6 +1,6 @@
 ## Notes on the network behavior
 
-TODO: To be credited to the original author.
+Improvement suggestions by Tim Jelinsky.
 
 1. baseport is only listening on master. Only needed by replicas and maybe client during install or preregistered host. Often, firewall rules will prevent this from anything but replicas.
 1. baseport_+ 1 is needed on replicas, but often large customers turn off listening on this port for the master.
